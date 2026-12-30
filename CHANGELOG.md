@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-30)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`49e5814`](https://github.com/stdlib-js/stdlib/commit/49e5814e1953a92e90783bbabd1f853dca08a873) - return `-Infinity` for `-Infinity` input in `stats/base/dists/gumbel/logpdf` [(#17545)](https://github.com/stdlib-js/stdlib/pull/17545)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17544](https://github.com/stdlib-js/stdlib/issues/17544)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`49e5814`](https://github.com/stdlib-js/stdlib/commit/49e5814e1953a92e90783bbabd1f853dca08a873) - **fix:** return `-Infinity` for `-Infinity` input in `stats/base/dists/gumbel/logpdf` [(#17545)](https://github.com/stdlib-js/stdlib/pull/17545) _(by Prince Pandey)_
 -   [`d2596cc`](https://github.com/stdlib-js/stdlib/commit/d2596cc62a31d1b6ba4a84d9bda89d417c9197dd) - **bench:** refactor random number generation in `stats/base/dists/gumbel/logpdf` [(#17484)](https://github.com/stdlib-js/stdlib/pull/17484) _(by naman goyal)_
 -   [`858b019`](https://github.com/stdlib-js/stdlib/commit/858b019c7df1c9f1d247116c3192a1235de65e80) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/logpdf` [(#16812)](https://github.com/stdlib-js/stdlib/pull/16812) _(by Razeen Shaheed)_
 -   [`fadc35f`](https://github.com/stdlib-js/stdlib/commit/fadc35f8deea196b87b23910c4188da05644f393) - **test:** migrate `stats/base/dists/gumbel/logpdf` to ULP-based assertions [(#15727)](https://github.com/stdlib-js/stdlib/pull/15727) _(by Athan Reines)_
@@ -34,11 +57,12 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
+-   Prince Pandey
 -   Razeen Shaheed
 -   naman goyal
 
